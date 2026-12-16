@@ -2,14 +2,11 @@ import { asset } from '../../lib/asset';
 import styles from './Sections.module.css';
 
 const SHOTS = [
-  { file: 'photobooth-1', alt: 'Photobooth totem with the Plim Plim skin, attract screen' },
-  {
-    file: 'photobooth-2',
-    alt: 'Photobooth totem with the Plim Plim skin, name screen with an on-screen keyboard',
-  },
+  { file: 'photobooth-1', alt: 'Photobooth totem, attract screen: tap to start' },
+  { file: 'photobooth-2', alt: 'Photobooth totem, name screen with an on-screen keyboard' },
   {
     file: 'photobooth-3',
-    alt: 'Photobooth totem with the Plim Plim skin, costume picker with four options',
+    alt: 'Photobooth totem, look picker: Cyberpunk, Renaissance and Astronaut',
   },
 ];
 
@@ -32,7 +29,7 @@ export function Interactive() {
       <article className={styles.piece}>
         <img
           src={asset('assets/home/la-garra.webp')}
-          alt="La Garra on a big screen: a claw over a pit of prizes, a QR code to join, and the phone controller with four arrows and a drop button"
+          alt="La Garra on a big screen: a claw over a pit of prizes in a candy-coloured arcade cabinet, a QR code to join, and the phone controller with four arrows and a drop button"
           width={1680}
           height={720}
           loading="lazy"
@@ -50,12 +47,12 @@ export function Interactive() {
 
       <article className={`${styles.piece} ${styles.pieceReverse}`}>
         <div className={styles.pieceText}>
-          <p className={styles.pieceKind}>AI kiosk · prototype · Plim Plim skin</p>
+          <p className={styles.pieceKind}>AI kiosk · prototype</p>
           <h3 className={styles.pieceTitle}>Photobooth totem</h3>
           <p className={styles.pieceBody}>
             An unattended kiosk for events. A guest walks up to a vertical touch screen, types a
-            name, picks a costume and gets photographed. Shown here with the Plim Plim skin, where
-            an AI model redraws the guest as a flat-vector character in the brand’s art style.
+            name, picks a look and gets photographed. An AI model then redraws the portrait in that
+            style: cyberpunk, Renaissance oil painting or astronaut.
           </p>
           <p className={styles.pieceKind}>Electron · React · Gemini image editing</p>
         </div>
