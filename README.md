@@ -1,4 +1,4 @@
-<a href="https://steppannws.github.io/portfolio/">
+<a href="https://stepans.space/">
   <img src="public/og.jpg" alt="Stepan Nikulenko — AI & full-stack engineer" width="100%" />
 </a>
 
@@ -8,7 +8,7 @@
 
 Technical Lead · AI · Mobile · Backend · Full-stack · Buenos Aires, AR — Remote · 🟢 Open to work
 
-**[View the site ↗](https://steppannws.github.io/portfolio/)** · **[Portfolio deck ↗](https://steppannws.github.io/portfolio/deck.html)** · **[CV (PDF) ↗](https://steppannws.github.io/portfolio/uploads/Stepan-Nikulenko-CV.pdf)**
+**[View the site ↗](https://stepans.space/)** · **[Portfolio deck ↗](https://stepans.space/deck.html)** · **[CV (PDF) ↗](https://stepans.space/uploads/Stepan-Nikulenko-CV.pdf)**
 
 ## AI & agentic development
 
