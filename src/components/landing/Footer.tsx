@@ -47,7 +47,7 @@ export function Footer() {
       )}
       <div className={`shell ${styles.inner}`}>
         <span className={styles.note}>© 2026 Stepan Nikulenko</span>
-        <a href={asset('deck.html')} className={styles.deckLink}>
+        <a href={asset('portfolio/deck.html')} className={styles.deckLink}>
           Full portfolio deck →
         </a>
         <span className={styles.note}>Remote — Buenos Aires, Argentina</span>

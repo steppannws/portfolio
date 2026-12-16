@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 test('deck renders and navigates with keyboard and hash', async ({ page }) => {
-  await page.goto('./deck.html');
+  await page.goto('./portfolio/deck.html');
 
   await expect(page.getByRole('heading', { name: /Stepan Nikulenko/ })).toBeVisible();
   await expect(page.getByText('1 / 16')).toBeVisible();
@@ -10,7 +10,7 @@ test('deck renders and navigates with keyboard and hash', async ({ page }) => {
   await expect(page.getByText('2 / 16')).toBeVisible();
   expect(page.url()).toContain('#2');
 
-  await page.goto('./deck.html#16');
+  await page.goto('./portfolio/deck.html#16');
   await expect(page.getByText('16 / 16')).toBeVisible();
   await expect(page.getByRole('heading', { name: /Let's build/ })).toBeVisible();
 });
@@ -18,7 +18,7 @@ test('deck renders and navigates with keyboard and hash', async ({ page }) => {
 test('every slide fits inside the 1920×1080 stage', async ({ page }) => {
   await page.setViewportSize({ width: 1920, height: 1080 });
   for (let n = 1; n <= 16; n++) {
-    await page.goto(`./deck.html#${n}`);
+    await page.goto(`./portfolio/deck.html#${n}`);
     await expect(page.getByText(`${n} / 16`)).toBeVisible();
     const overflowing = await page.evaluate(() => {
       const stage = document.querySelector('[class*="stage"]')!.getBoundingClientRect();
