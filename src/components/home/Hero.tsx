@@ -1,20 +1,44 @@
-import { CONTACT_EMAIL, NOW, type NowItem } from '../../data/home';
-import { StatusDot, WatchedlyMark } from './marks';
+import { useEffect, useRef } from 'react';
+import { CONTACT_EMAIL, NOW } from '../../data/home';
+import { Header } from './Header';
+import { StatusDot } from './marks';
 import styles from './Home.module.css';
 
-function NowIcon({ id }: { id: NowItem['id'] }) {
-  if (id === 'watchedly') return <WatchedlyMark size={44} />;
-  const glyph = { tydee: 't', patio: 'p.', remotego: 'RG' }[id];
-  return (
-    <span aria-hidden="true" className={`${styles.nowIcon} ${styles[`nowIcon-${id}`]}`}>
-      {glyph}
-    </span>
-  );
+/**
+ * Draws the animated relief behind the header once three.js has loaded.
+ * Without WebGL 2 the header keeps the gradient set in CSS.
+ */
+function useHeroShader() {
+  const hostRef = useRef<HTMLElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    const canvas = canvasRef.current;
+    if (!host || !canvas || typeof WebGL2RenderingContext === 'undefined') return;
+
+    let cancelled = false;
+    let stop: (() => void) | null = null;
+    void import('../../lib/heroShader').then(({ startHeroShader }) => {
+      if (!cancelled) stop = startHeroShader(canvas, host);
+    });
+    return () => {
+      cancelled = true;
+      stop?.();
+    };
+  }, []);
+
+  return { hostRef, canvasRef };
 }
 
 export function Hero() {
+  const { hostRef, canvasRef } = useHeroShader();
+
   return (
-    <section className={styles.hero}>
+    <header ref={hostRef} className={styles.hero}>
+      <canvas ref={canvasRef} aria-hidden="true" className={styles.heroCanvas} />
+      <Header />
+
       <div className={styles.heroText}>
         <p className={styles.kicker}>{'// Buenos Aires, working remote'}</p>
         <h1 className={styles.title}>Software engineer and product maker.</h1>
@@ -35,20 +59,21 @@ export function Hero() {
 
       <div className={styles.now}>
         <p className={styles.nowLabel}>right now</p>
-        {NOW.map((item) => (
-          <a key={item.id} href={`#${item.id}`} className={styles.nowRow}>
-            <NowIcon id={item.id} />
-            <span className={styles.nowBody}>
-              <span className={styles.nowName}>{item.name}</span>
+        <div className={styles.nowCards}>
+          {NOW.map((item) => (
+            <a key={item.id} href={`#${item.id}`} className={styles.nowCard}>
+              <span className={styles.nowHead}>
+                <span className={styles.nowName}>{item.name}</span>
+                <span className={styles.nowStatus} data-status={item.status}>
+                  <StatusDot status={item.status} />
+                  {item.status}
+                </span>
+              </span>
               <span className={styles.nowRole}>{item.role}</span>
-            </span>
-            <span className={styles.nowStatus}>
-              <StatusDot status={item.status} />
-              {item.status}
-            </span>
-          </a>
-        ))}
+            </a>
+          ))}
+        </div>
       </div>
-    </section>
+    </header>
   );
 }

@@ -64,6 +64,8 @@ Playwright, deployed to GitHub Pages via Actions.
 
 `public/deck.html` only redirects the old `/deck.html` address to `/portfolio/deck.html`, keeping the slide hash.
 
+The home header's background is a three.js fragment shader (`src/lib/heroShader.ts`), loaded on demand after the first paint. Without WebGL 2 the header keeps its CSS gradient, and with reduced motion it draws one still frame.
+
 ### Development
 
 ```bash
