@@ -1,0 +1,70 @@
+/* Tokens and base styles for the home page (`/`). The previous landing keeps tokens.css + global.css. */
+:root {
+  --bg: #f4f3ef;
+  --ink: #111110;
+  --text: #3d3b36;
+  --muted: #55534d;
+  --line: #dcd9d0;
+  --line-soft: #ebe8e0;
+  --card: #ffffff;
+  --accent: #c2370f;
+  --live: #1f9d55;
+
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius: 28px;
+  --gap: 20px;
+  --section-gap: clamp(56px, 6vw, 96px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  opacity: 0.72;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

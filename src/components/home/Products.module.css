@@ -1,0 +1,360 @@
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+
+/* ── product tile: each one wears its product's own palette ─────────────── */
+
+.tile {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--tile-bg);
+  color: var(--tile-ink);
+  scroll-margin-top: 16px;
+}
+
+/* the screenshot runs off the bottom edge */
+.bleed {
+  padding-bottom: 0;
+}
+
+.tileHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--tile-label);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(26px, 2.6vw, 36px);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.body {
+  max-width: 60ch;
+  color: var(--tile-text);
+}
+
+.cta,
+.soon {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.cta {
+  background: var(--tile-cta-bg);
+  color: var(--tile-cta-ink);
+  text-decoration: none;
+}
+
+.soon {
+  border: 1px dashed var(--tile-label);
+}
+
+.shot {
+  margin-top: auto;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+
+/* ── Tydee ──────────────────────────────────────────────────────────────── */
+
+.tydee {
+  --tile-bg: #1b4332;
+  --tile-ink: #e6f2ec;
+  --tile-text: #cfe3d8;
+  --tile-label: #b0f0d6;
+  --tile-cta-bg: #b0f0d6;
+  --tile-cta-ink: #0f2418;
+  --pill-bg: #0f2418;
+  --pill-ink: #b0f0d6;
+  flex-basis: 100%;
+  gap: 28px;
+}
+
+.tydeeLogo {
+  width: 118px;
+}
+
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 56px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.splitCol {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.showcase {
+  --showcase-gap: clamp(10px, 1.3vw, 16px);
+  display: flex;
+  gap: var(--showcase-gap);
+  align-items: flex-start;
+}
+
+.showcaseCol {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--showcase-gap);
+}
+
+.colWide {
+  flex-grow: 1.45;
+}
+
+.colNarrow {
+  flex-grow: 0.62;
+}
+
+.showcaseCol > img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.showcaseCol > .phone {
+  border-radius: 16px;
+}
+
+.window {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.windowBar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  background: #eef2ef;
+  border-bottom: 1px solid #dfe6e1;
+}
+
+.windowBar > span[aria-hidden] {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #cfd8d2;
+}
+
+.windowLabel {
+  margin-left: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #4a5a50;
+}
+
+/* ── Watchedly ──────────────────────────────────────────────────────────── */
+
+.watchedly {
+  --tile-bg: #0d0e12;
+  --tile-ink: #f1f1f4;
+  --tile-text: #b4b7c2;
+  --tile-label: #f2b83a;
+  --tile-cta-bg: #f2b83a;
+  --tile-cta-ink: #1a1400;
+  --pill-bg: #262a35;
+  --pill-ink: #f1f1f4;
+  --pill-dot: #4ade80;
+}
+
+.watchedlyName {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+
+.watchedly .shot {
+  border: 1px solid #262a35;
+  border-bottom: 0;
+}
+
+/* ── patio. ─────────────────────────────────────────────────────────────── */
+
+.patio {
+  --tile-bg: #0f31e8;
+  --tile-ink: #ffffff;
+  --tile-text: #eef1ff;
+  --tile-label: #dfe5ff;
+  --pill-bg: #0a0a0a;
+  --pill-ink: #ffffff;
+}
+
+.patioName {
+  font-family: 'Archivo', var(--font-display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 30px;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.patioName > span {
+  color: #0a0a0a;
+}
+
+/* ── RemoteGo: paper card, dark-mode screenshot ─────────────────────────── */
+
+.remotego {
+  --tile-bg: #e8e4dd;
+  --tile-ink: #12100e;
+  --tile-text: #3d3831;
+  --tile-label: #1f6f4a;
+  --pill-bg: #12100e;
+  --pill-ink: #faf8f4;
+  flex-basis: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 28px 48px;
+  align-items: flex-end;
+  border: 1px solid #c9c3b8;
+}
+
+.remotegoText {
+  flex: 1 1 320px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-bottom: clamp(24px, 3vw, 36px);
+}
+
+.remotegoText .soon {
+  margin-top: auto;
+  border-color: #6c655a;
+}
+
+.remotegoName {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.32em;
+}
+
+.remotegoShot {
+  flex: 1.5 1 420px;
+  min-width: 0;
+  border-radius: 10px 10px 0 0;
+  border: 1px solid #12100e;
+  border-bottom: 0;
+}
+
+/* ── tools ──────────────────────────────────────────────────────────────── */
+
+.tool {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  border-radius: var(--radius);
+  background: var(--tool-bg);
+  color: var(--tool-ink);
+}
+
+.tool-ink {
+  --tool-bg: var(--ink);
+  --tool-ink: var(--bg);
+  --tool-kind: #a8a59d;
+  --tool-text: #c9c5bb;
+}
+
+.tool-card {
+  --tool-bg: var(--card);
+  --tool-ink: var(--ink);
+  --tool-kind: var(--muted);
+  --tool-text: var(--text);
+  border: 1px solid var(--line);
+}
+
+.tool-accent {
+  --tool-bg: var(--accent);
+  --tool-ink: #ffffff;
+  --tool-kind: #ffe3d6;
+  --tool-text: #fff1ea;
+}
+
+.toolKind {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--tool-kind);
+}
+
+.toolName {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.toolBody {
+  color: var(--tool-text);
+}
+
+.toolLink,
+.toolNote {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+.toolLink {
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
+/* ── small screens ──────────────────────────────────────────────────────── */
+
+@media (max-width: 720px) {
+  /* web platform on its own row, jobs and phone side by side under it */
+  .showcase {
+    flex-wrap: wrap;
+  }
+
+  .colWide {
+    flex-basis: 100%;
+  }
+}

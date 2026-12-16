@@ -9,8 +9,9 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        deck: resolve(__dirname, 'deck.html'),
+        home: resolve(__dirname, 'index.html'),
+        main: resolve(__dirname, 'portfolio/index.html'),
+        deck: resolve(__dirname, 'portfolio/deck.html'),
       },
     },
   },

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 test('landing renders hero and sections in dark mode', async ({ page }) => {
-  await page.goto('./');
+  await page.goto('./portfolio/');
 
   await expect(page.getByRole('heading', { name: /Stepan Nikulenko/ })).toBeVisible();
   await expect(page.locator('#work')).toBeVisible();
@@ -16,7 +16,7 @@ test('landing renders hero and sections in dark mode', async ({ page }) => {
 test('tapping the face drops the climber to the bottom platform and the arrows drive it', async ({
   page,
 }) => {
-  await page.goto('./');
+  await page.goto('./portfolio/');
   // the loader keeps swallowing clicks until its fade-out finishes
   await expect(page.locator('#boot-loader')).toBeHidden();
 

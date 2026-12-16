@@ -8,7 +8,7 @@
 
 Technical Lead · AI · Mobile · Backend · Full-stack · Buenos Aires, AR — Remote · 🟢 Open to work
 
-**[View the site ↗](https://stepans.space/)** · **[Portfolio deck ↗](https://stepans.space/deck.html)** · **[CV (PDF) ↗](https://stepans.space/uploads/Stepan-Nikulenko-CV.pdf)**
+**[View the site ↗](https://stepans.space/)** · **[Previous landing ↗](https://stepans.space/portfolio/)** · **[Portfolio deck ↗](https://stepans.space/portfolio/deck.html)** · **[CV (PDF) ↗](https://stepans.space/uploads/Stepan-Nikulenko-CV.pdf)**
 
 ## AI & agentic development
 
@@ -56,10 +56,13 @@ Playwright, deployed to GitHub Pages via Actions.
 
 ### Pages
 
-| Entry                      | What it is                                                                                         |
-| -------------------------- | -------------------------------------------------------------------------------------------------- |
-| `index.html` → `/`         | Landing — editorial one-pager: paper/band alternating sections, oversized display type, dark-only  |
-| `deck.html` → `/deck.html` | 16-slide deck — keyboard nav (arrows/Home/End), hash-linkable slides, scale-to-fit 1920×1080 stage |
+| Entry                                          | What it is                                                                                                                              |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `index.html` → `/`                             | Home: products, tools, interactive work and client work on a light bento layout (`src/components/home/`, content in `src/data/home.ts`) |
+| `portfolio/index.html` → `/portfolio/`         | Previous landing: editorial one-pager with paper/band alternating sections, oversized display type, dark-only                           |
+| `portfolio/deck.html` → `/portfolio/deck.html` | 16-slide deck: keyboard nav (arrows/Home/End), hash-linkable slides, scale-to-fit 1920×1080 stage                                       |
+
+`public/deck.html` only redirects the old `/deck.html` address to `/portfolio/deck.html`, keeping the slide hash.
 
 ### Development
 
