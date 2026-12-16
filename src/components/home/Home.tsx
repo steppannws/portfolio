@@ -1,4 +1,3 @@
-import { Header } from './Header';
 import { Hero } from './Hero';
 import { Products } from './Products';
 import { Interactive } from './Interactive';
@@ -10,9 +9,8 @@ import styles from './Home.module.css';
 export function Home() {
   return (
     <div id="top" className={styles.shell}>
-      <Header />
+      <Hero />
       <main>
-        <Hero />
         <Products />
         <Interactive />
         <ClientWork />

@@ -7,9 +7,10 @@ const LINKS = [
   { label: 'about', href: '#about' },
 ];
 
+/** The bar at the top of the hero: name, section links and availability. */
 export function Header() {
   return (
-    <header className={styles.header}>
+    <div className={styles.bar}>
       <a href="#top" className={styles.brand}>
         Stepan Nikulenko
       </a>
@@ -24,6 +25,6 @@ export function Header() {
           open to work
         </a>
       </nav>
-    </header>
+    </div>
   );
 }

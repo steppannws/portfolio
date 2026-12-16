@@ -51,6 +51,14 @@ describe('Home', () => {
     }
   });
 
+  it('keeps the header readable without WebGL: the shader canvas is decoration only', () => {
+    const { container } = render(<Home />);
+    const canvas = container.querySelector('header canvas');
+    expect(canvas).toHaveAttribute('aria-hidden', 'true');
+    expect(canvas).not.toHaveAttribute('data-live');
+    expect(screen.getByRole('navigation', { name: 'Sections' })).toBeInTheDocument();
+  });
+
   it('lists the client work as a table', () => {
     render(<Home />);
     const table = screen.getByRole('table');
