@@ -96,7 +96,7 @@ function Tydee() {
             and costs. One of three founders; I worked across the whole platform and now lead
             mobile.
           </p>
-          <a href="https://www.tydee.io/" className={styles.cta}>
+          <a href="https://www.tydee.io/" target="_blank" rel="noopener" className={styles.cta}>
             tydee.io ↗
           </a>
         </div>
@@ -122,7 +122,7 @@ function Watchedly() {
         A Chrome extension records what you play on Netflix, HBO Max, Apple TV and Flow. When a
         match isn’t confident, it asks instead of guessing.
       </p>
-      <a href="https://watchedly.app" className={styles.cta}>
+      <a href="https://watchedly.app" target="_blank" rel="noopener" className={styles.cta}>
         watchedly.app ↗
       </a>
       <img
@@ -202,7 +202,7 @@ function Tools() {
           <h3 className={styles.toolName}>{tool.name}</h3>
           <p className={styles.toolBody}>{tool.body}</p>
           {tool.link && (
-            <a href={tool.link.href} className={styles.toolLink}>
+            <a href={tool.link.href} target="_blank" rel="noopener" className={styles.toolLink}>
               {tool.link.label}
             </a>
           )}

@@ -34,6 +34,15 @@ describe('Home', () => {
     expect(screen.getAllByText('Launching soon')).toHaveLength(2);
   });
 
+  it('opens project links in a new tab', () => {
+    render(<Home />);
+    for (const name of ['tydee.io ↗', 'watchedly.app ↗', 'GitHub ↗']) {
+      const link = screen.getByRole('link', { name });
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener');
+    }
+  });
+
   it('points every "right now" row at its product tile', () => {
     const { container } = render(<Home />);
     for (const id of ['tydee', 'watchedly', 'patio', 'remotego']) {
