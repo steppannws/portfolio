@@ -41,11 +41,12 @@ export function Hero() {
 
       <div className={styles.heroText}>
         <p className={styles.kicker}>{'// Buenos Aires, working remote'}</p>
-        <h1 className={styles.title}>Software engineer and product maker.</h1>
+        <h1 className={styles.title}>Forward deployed engineer and product maker.</h1>
         <p className={styles.lead}>
           I’m Stepan Nikulenko. For fifteen years I’ve shipped mobile apps, backends and AI tools
-          for fintech, edtech and travel companies. Now I build products of my own, and interactive
-          pieces with Doopler Studio.
+          for fintech, edtech and travel companies. Now I work close to the customer as a forward
+          deployed engineer, and I build products of my own and interactive pieces with Doopler
+          Studio.
         </p>
         <div className={styles.actions}>
           <a href="#products" className={styles.buttonPrimary}>

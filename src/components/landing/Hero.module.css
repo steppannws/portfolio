@@ -105,6 +105,11 @@
   color: var(--ink);
 }
 
+/* keeps "hands-on —" from breaking at its hyphen */
+.nowrap {
+  white-space: nowrap;
+}
+
 /*
  * The portrait is a transparent PNG, so it sits directly on the page with no
  * plate or edge fade behind it.

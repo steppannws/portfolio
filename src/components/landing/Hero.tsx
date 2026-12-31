@@ -9,8 +9,8 @@ import styles from './Hero.module.css';
 const MAX_FONT_WAIT_MS = 4000;
 
 const META = [
-  { label: 'Role', value: 'Technical Lead' },
-  { label: 'Focus', value: 'AI · Mobile · Backend · Full-stack' },
+  { label: 'Role', value: 'Forward Deployed Engineer' },
+  { label: 'Focus', value: 'AI · Mobile · Full-stack' },
   { label: 'Based', value: 'Buenos Aires, AR — Remote' },
   { label: 'Status', value: 'Open to work', live: true },
 ];
@@ -199,8 +199,9 @@ export function Hero() {
             </span>
           </h1>
           <p className={styles.role}>
-            AI <span className="serif">&amp;</span> full-stack engineer, fifteen years
-            hands-on&nbsp;— building LLM-powered, agentic products end to end.
+            Forward deployed engineer for AI, mobile <span className="serif">&amp;</span> full-stack
+            products, fifteen years <span className={styles.nowrap}>hands-on&nbsp;—</span> close to
+            the customer, from the first conversation to production.
           </p>
         </div>
         <div className={styles.portrait}>

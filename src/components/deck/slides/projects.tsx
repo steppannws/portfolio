@@ -71,11 +71,11 @@ export const PROJECT_SLIDES: ProjectSlideProps[] = [
     ),
   },
   {
-    date: 'Startup',
+    date: '2025 — Present',
     role: 'Co-founder · Full-Stack',
     title: 'Tydee',
     description:
-      'A startup I co-founded — a multi-tenant platform that helps cleaning companies manage their work, employees and clients.',
+      'A startup I co-founded — a multi-tenant platform that helps cleaning companies manage their work, employees and clients. Launched publicly in December 2026.',
     points: [
       'Multi-tenant SaaS across three surfaces — customer web, admin console & mobile app',
       'Manage jobs, scheduling, teams and client relationships in one place',
@@ -96,6 +96,40 @@ export const PROJECT_SLIDES: ProjectSlideProps[] = [
           className={styles.mediaImage}
         />
       </div>
+    ),
+  },
+  {
+    date: '2026 — Present',
+    role: 'Founder',
+    title: 'Clanario',
+    description: 'A family organizer for health, money and lists — a product of my own.',
+    points: [
+      'Documents, medication reminders, shared calendar and budgets',
+      'Currently in closed demo',
+    ],
+    tags: ['Family Organizer', 'Closed Demo', 'clanario.com'],
+    media: (
+      <img
+        src={asset('assets/clanario-home.webp')}
+        alt="Clanario home page"
+        className={styles.mediaImage}
+      />
+    ),
+  },
+  {
+    date: '2026 — Present',
+    role: 'Creator',
+    title: 'Watchedly',
+    description:
+      'A web app and Chrome extension for everything you watch on streaming — a product of my own.',
+    points: ['Records what you watch on streaming', 'Suggests what to watch next'],
+    tags: ['Web App', 'Chrome Extension', 'watchedly.app'],
+    media: (
+      <img
+        src={asset('assets/watchedly-home.webp')}
+        alt="Watchedly home page"
+        className={styles.mediaImage}
+      />
     ),
   },
   {

@@ -5,7 +5,7 @@ export const CONTACT_EMAIL = 'stepan.nikulenko@gmail.com';
 export type Status = 'live' | 'pre-launch';
 
 export interface NowItem {
-  id: 'tydee' | 'watchedly' | 'patio' | 'remotego';
+  id: 'tydee' | 'threemangos' | 'watchedly' | 'clanario' | 'patio' | 'remotego';
   name: string;
   role: string;
   status: Status;
@@ -13,7 +13,9 @@ export interface NowItem {
 
 export const NOW: NowItem[] = [
   { id: 'tydee', name: 'Tydee', role: 'Co-founder, mobile lead', status: 'live' },
+  { id: 'threemangos', name: 'ThreeMangos', role: 'Co-founder, digital agency', status: 'live' },
   { id: 'watchedly', name: 'Watchedly', role: 'Creator', status: 'live' },
+  { id: 'clanario', name: 'Clanario', role: 'Founder, family organizer', status: 'pre-launch' },
   { id: 'patio', name: 'patio.', role: 'Creative spaces, Buenos Aires', status: 'pre-launch' },
   { id: 'remotego', name: 'RemoteGo', role: 'Time tracker for macOS', status: 'pre-launch' },
 ];
@@ -96,16 +98,16 @@ export const CLIENT_WORK: ClientProject[] = [
 
 export const CAPABILITIES = [
   {
-    title: 'Product engineering',
-    body: 'From a blank repo to the App Store: scope, build, release and what comes after.',
+    title: 'Forward deployed engineering',
+    body: 'Next to the customer: scope the problem, build the solution and put it in production. From a blank repo to the App Store.',
   },
   {
     title: 'AI & agentic development',
     body: 'LLM integration, RAG pipelines, tool use, MCP servers and agentic workflows in real delivery.',
   },
   {
-    title: 'Mobile & backend',
-    body: 'React Native at scale, Swift and Kotlin bridges, Node.js services and PostgreSQL.',
+    title: 'Mobile & full-stack',
+    body: 'React Native at scale, Swift and Kotlin bridges, React and Next.js front ends, Node.js services and PostgreSQL.',
   },
   {
     title: 'Technical leadership',

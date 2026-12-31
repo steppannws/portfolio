@@ -11,8 +11,12 @@ export function About() {
         </h2>
         <p>
           It started with the first computer my father brought home, which I took apart piece by
-          piece. Fifteen years later I design and ship products end to end: native mobile apps,
-          Node.js services, and AI agents that do real work.
+          piece. Fifteen years later I design and ship products end to end: mobile apps, SaaS,
+          e-commerce and fintech, with Node.js services and AI agents that do real work.
+        </p>
+        <p>
+          Today I work as a forward deployed engineer: close to the customer, from understanding the
+          problem to the product running in production. I co-founded Tydee and ThreeMangos.
         </p>
         <p>
           As technical lead at Goalsetter and lead developer at MediaMonks I guided teams of up to

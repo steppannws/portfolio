@@ -165,6 +165,62 @@ function Patio() {
   );
 }
 
+function Clanario() {
+  return (
+    <article id="clanario" className={`${styles.tile} ${styles.bleed} ${styles.clanario}`}>
+      <div className={styles.tileHead}>
+        <span className={styles.clanarioName}>Clanario</span>
+        <StatusPill status="pre-launch" label="closed demo" />
+      </div>
+      <p className={styles.label}>own product · founder</p>
+      <h3 className={styles.title}>A family’s health, money and lists in one place.</h3>
+      <p className={styles.body}>
+        A family organizer. Documents with expiry warnings, medication reminders, a shared calendar,
+        shopping lists and household budgets, where everyone at home can see them.
+      </p>
+      <a href="https://clanario.com/" target="_blank" rel="noopener" className={styles.cta}>
+        clanario.com ↗
+      </a>
+      <img
+        src={asset('assets/clanario-home.webp')}
+        alt="Clanario landing page: “Did anybody buy milk?” next to a felt family sitting on the roof of their house"
+        width={1280}
+        height={720}
+        loading="lazy"
+        className={styles.shot}
+      />
+    </article>
+  );
+}
+
+function ThreeMangos() {
+  return (
+    <article id="threemangos" className={`${styles.tile} ${styles.bleed} ${styles.threemangos}`}>
+      <div className={styles.tileHead}>
+        <span className={styles.threemangosName}>ThreeMangos</span>
+        <StatusPill status="live" />
+      </div>
+      <p className={styles.label}>agency · co-founder · Buenos Aires</p>
+      <h3 className={styles.title}>We design, build and launch digital products.</h3>
+      <p className={styles.body}>
+        A founder-led digital agency: websites, e-commerce, custom software, mobile apps and AI
+        automations. I work directly with our clients, from scoping the problem to launch.
+      </p>
+      <a href="https://threemangos.agency/" target="_blank" rel="noopener" className={styles.cta}>
+        threemangos.agency ↗
+      </a>
+      <img
+        src={asset('assets/threemangos-home.webp')}
+        alt="ThreeMangos home page: Three Mangos Agency, a digital agency in Buenos Aires"
+        width={1280}
+        height={720}
+        loading="lazy"
+        className={styles.shot}
+      />
+    </article>
+  );
+}
+
 function RemoteGo() {
   return (
     <article id="remotego" className={`${styles.tile} ${styles.bleed} ${styles.remotego}`}>
@@ -220,12 +276,16 @@ export function Products() {
         <h2 id="products-title" className={shared.sectionTitle}>
           Products and tools
         </h2>
-        <p className={shared.sectionNote}>4 products · 3 tools · all started by me</p>
+        <p className={shared.sectionNote}>5 products · 3 tools · and the agency I co-founded</p>
       </div>
       <Tydee />
       <div className={styles.row}>
         <Watchedly />
         <Patio />
+      </div>
+      <div className={styles.row}>
+        <Clanario />
+        <ThreeMangos />
       </div>
       <RemoteGo />
       <Tools />

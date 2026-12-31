@@ -18,11 +18,12 @@ export function AboutSlide() {
           spark. Websites, interactive games, and everything since.
         </p>
         <p className={styles.aboutParagraph}>
-          Fifteen years on, I lead as well as build. As{' '}
-          <span className={styles.aboutHighlight}>technical lead at Goalsetter</span> — and lead
-          developer at MediaMonks before that — I&apos;ve guided teams of up to 12 engineers:
-          setting code standards, mentoring developers, and turning business requirements into
-          products that ship.
+          Fifteen years on, I work as a{' '}
+          <span className={styles.aboutHighlight}>forward deployed engineer</span>: close to the
+          customer, from understanding the problem to the product running in production. As
+          technical lead at Goalsetter — and lead developer at MediaMonks before that — I&apos;ve
+          guided teams of up to 12 engineers: setting code standards, mentoring developers, and
+          turning business requirements into products that ship.
         </p>
       </div>
       <div className={styles.aboutAside}>

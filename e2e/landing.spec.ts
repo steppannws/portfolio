@@ -3,6 +3,9 @@ import { expect, test } from '@playwright/test';
 test('landing renders hero and sections in dark mode', async ({ page }) => {
   await page.goto('./portfolio/');
 
+  await expect(page).toHaveTitle(
+    'Stepan Nikulenko — Forward Deployed Engineer · AI, Mobile & Full-Stack'
+  );
   await expect(page.getByRole('heading', { name: /Stepan Nikulenko/ })).toBeVisible();
   await expect(page.locator('#work')).toBeVisible();
 
@@ -10,7 +13,7 @@ test('landing renders hero and sections in dark mode', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Light' })).toHaveCount(0);
 
   const workCards = page.locator('#work h3');
-  await expect(workCards).toHaveCount(10);
+  await expect(workCards).toHaveCount(13);
 });
 
 test('tapping the face drops the climber to the bottom platform and the arrows drive it', async ({

@@ -1,14 +1,14 @@
 import styles from './slides.module.css';
 import { asset } from '../../../lib/asset';
 
-const PILLS = ['AI Agents', 'Agentic Development', 'TypeScript', 'Node.js'];
+const PILLS = ['React Native', 'AI Agents', 'Agentic Development', 'TypeScript', 'Node.js'];
 
 export function CoverSlide() {
   return (
     <div className={`${styles.slide} ${styles.coverSlide}`}>
       <div className={styles.coverText}>
         <div className={`${styles.kicker} ${styles.coverKicker}`}>
-          Technical Lead · AI &amp; Full-Stack
+          Forward Deployed Engineer · AI, Mobile &amp; Full-Stack
           <span className={styles.coverKickerRule} />
           15+ Years
         </div>
@@ -20,9 +20,8 @@ export function CoverSlide() {
             <span className={styles.accentDot}>.</span>
           </h1>
           <p className={styles.coverSubtitle}>
-            AI &amp; full-stack engineer and technical lead — designing AI agents and agentic
-            workflows, and shipping fintech and edtech products end to end across mobile, backend
-            and web.
+            Forward deployed engineer for AI, mobile &amp; full-stack products, fifteen years
+            hands-on — close to the customer, from the first conversation to production.
           </p>
         </div>
         <div className={styles.pills}>

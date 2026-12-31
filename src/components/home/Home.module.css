@@ -207,7 +207,8 @@
 }
 
 .nowCard {
-  flex: 1 1 230px;
+  /* three per row on wide screens: six cards read as two even rows */
+  flex: 1 1 max(230px, 30%);
   display: flex;
   flex-direction: column;
   gap: 2px;
