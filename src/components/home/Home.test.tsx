@@ -4,10 +4,13 @@ import { CLIENT_WORK, CONTACT_EMAIL } from '../../data/home';
 import { Home } from './Home';
 
 describe('Home', () => {
-  it('leads with the positioning and the four products', () => {
+  it('leads with the positioning, the products and the agency', () => {
     render(<Home />);
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Software engineer and product maker.' })
+      screen.getByRole('heading', {
+        level: 1,
+        name: 'Forward deployed engineer and product maker.',
+      })
     ).toBeInTheDocument();
 
     const products = screen.getByRole('region', { name: 'Products and tools' });
@@ -16,12 +19,14 @@ describe('Home', () => {
       'Everything you watch, in one library.',
       'Creative spaces by the hour, day or month.',
       'Track honestly. Invoice instantly.',
+      'A family’s health, money and lists in one place.',
+      'We design, build and launch digital products.',
     ]) {
       expect(within(products).getByRole('heading', { name: title })).toBeInTheDocument();
     }
   });
 
-  it('links only the products that are live', () => {
+  it('links the products that have a public site', () => {
     render(<Home />);
     expect(screen.getByRole('link', { name: 'tydee.io ↗' })).toHaveAttribute(
       'href',
@@ -31,12 +36,26 @@ describe('Home', () => {
       'href',
       'https://watchedly.app'
     );
+    expect(screen.getByRole('link', { name: 'clanario.com ↗' })).toHaveAttribute(
+      'href',
+      'https://clanario.com/'
+    );
+    expect(screen.getByRole('link', { name: 'threemangos.agency ↗' })).toHaveAttribute(
+      'href',
+      'https://threemangos.agency/'
+    );
     expect(screen.getAllByText('Launching soon')).toHaveLength(2);
   });
 
   it('opens project links in a new tab', () => {
     render(<Home />);
-    for (const name of ['tydee.io ↗', 'watchedly.app ↗', 'GitHub ↗']) {
+    for (const name of [
+      'tydee.io ↗',
+      'watchedly.app ↗',
+      'clanario.com ↗',
+      'threemangos.agency ↗',
+      'GitHub ↗',
+    ]) {
       const link = screen.getByRole('link', { name });
       expect(link).toHaveAttribute('target', '_blank');
       expect(link).toHaveAttribute('rel', 'noopener');
@@ -45,7 +64,7 @@ describe('Home', () => {
 
   it('points every "right now" row at its product tile', () => {
     const { container } = render(<Home />);
-    for (const id of ['tydee', 'watchedly', 'patio', 'remotego']) {
+    for (const id of ['tydee', 'threemangos', 'watchedly', 'clanario', 'patio', 'remotego']) {
       expect(container.querySelector(`a[href="#${id}"]`)).not.toBeNull();
       expect(container.querySelector(`article#${id}`)).not.toBeNull();
     }
@@ -57,6 +76,17 @@ describe('Home', () => {
     expect(canvas).toHaveAttribute('aria-hidden', 'true');
     expect(canvas).not.toHaveAttribute('data-live');
     expect(screen.getByRole('navigation', { name: 'Sections' })).toBeInTheDocument();
+  });
+
+  it('states the forward deployed positioning in About', () => {
+    render(<Home />);
+    const about = screen.getByRole('region', { name: 'Hands-on, from idea to release.' });
+    expect(
+      within(about).getByText(/Today I work as a forward deployed engineer: close to the customer/)
+    ).toBeInTheDocument();
+    expect(
+      within(about).getByRole('heading', { name: 'Forward deployed engineering' })
+    ).toBeInTheDocument();
   });
 
   it('lists the client work as a table', () => {

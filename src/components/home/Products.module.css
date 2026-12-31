@@ -233,6 +233,50 @@
   color: #0a0a0a;
 }
 
+/* ── Clanario: the slate of its landing page ────────────────────────────── */
+
+.clanario {
+  --tile-bg: #4b5a66;
+  --tile-ink: #fbf6ea;
+  --tile-text: #dde3e6;
+  --tile-label: #f0dfb8;
+  --tile-cta-bg: #fbf6ea;
+  --tile-cta-ink: #26323b;
+  --pill-bg: #26323b;
+  --pill-ink: #fbf6ea;
+}
+
+.clanarioName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+/* ── ThreeMangos: mango card, white site ────────────────────────────────── */
+
+.threemangos {
+  --tile-bg: #ffc53d;
+  --tile-ink: #0a0a0a;
+  --tile-text: #33280a;
+  --tile-label: #5c4300;
+  --tile-cta-bg: #0a0a0a;
+  --tile-cta-ink: #ffffff;
+  --pill-bg: #0a0a0a;
+  --pill-ink: #ffffff;
+  --pill-dot: #4ade80;
+}
+
+.threemangosName {
+  font-family: 'Archivo', var(--font-display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
 /* ── RemoteGo: paper card, dark-mode screenshot ─────────────────────────── */
 
 .remotego {
