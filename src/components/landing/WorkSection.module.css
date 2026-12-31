@@ -28,11 +28,17 @@
   padding-bottom: 8px;
 }
 
+/* closes the paper stock with the space the archive band opens with */
+.nowBuilding {
+  padding-bottom: clamp(56px, 7vw, 110px);
+}
+
 .archive {
   padding-block: clamp(56px, 7vw, 110px) clamp(36px, 4vw, 64px);
 }
 
-.archiveHeader {
+/* eyebrow + note above an index list */
+.indexHeader {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -41,12 +47,12 @@
   flex-wrap: wrap;
 }
 
-.archiveHeader :global(.eyebrow) {
+.indexHeader :global(.eyebrow) {
   flex: 1;
   min-width: 240px;
 }
 
-.archiveNote {
+.indexNote {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.16em;

@@ -7,8 +7,17 @@ describe('Hero', () => {
     render(<Hero />);
     expect(screen.getByRole('heading', { name: /Stepan\s+Nikulenko/ })).toBeInTheDocument();
     expect(screen.getByAltText('Stepan Nikulenko')).toBeInTheDocument();
-    expect(screen.getByText('Technical Lead')).toBeInTheDocument();
+    expect(screen.getByText('Forward Deployed Engineer')).toBeInTheDocument();
+    expect(screen.getByText('AI · Mobile · Full-stack')).toBeInTheDocument();
+    expect(screen.getByText('Buenos Aires, AR — Remote')).toBeInTheDocument();
     expect(screen.getByText('Open to work')).toBeInTheDocument();
+  });
+
+  it('states the forward deployed role under the name', () => {
+    render(<Hero />);
+    expect(screen.getByText(/Forward deployed engineer for AI, mobile/)).toHaveTextContent(
+      'Forward deployed engineer for AI, mobile & full-stack products, fifteen years hands-on — close to the customer, from the first conversation to production.'
+    );
   });
 
   it('lifts the boot loader once the portrait and fonts are ready', async () => {

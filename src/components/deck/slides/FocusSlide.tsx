@@ -8,13 +8,13 @@ const CARDS = [
   },
   {
     index: '02',
-    title: 'FinTech',
-    body: "Banking, investing and rewards apps — Goalsetter's flagship, plus retail loyalty programs. Consumer money, done right.",
+    title: 'Mobile',
+    body: 'React Native at scale, native Swift and Kotlin bridges, release pipelines and performance work.',
   },
   {
     index: '03',
-    title: 'EdTech',
-    body: 'Classroom platforms and financial-literacy tools — web apps, backend services and deep LMS integrations.',
+    title: 'Full-Stack',
+    body: 'React and Next.js front ends, Node.js services, PostgreSQL, microservices and the integrations that hold products together.',
   },
 ];
 
@@ -38,8 +38,8 @@ export function FocusSlide() {
           <h2 className={styles.focusTitle}>What I build.</h2>
         </div>
         <p className={styles.focusLede}>
-          From AI agents and agentic workflows to fintech and edtech products — three areas where I
-          ship real product.
+          Products taken to production, close to the customer — mobile apps, SaaS, e-commerce and
+          fintech.
         </p>
       </div>
       <div className={styles.focusCards}>

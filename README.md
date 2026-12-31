@@ -6,7 +6,7 @@
 
 **AI & full-stack engineer, fifteen years hands-on — building LLM-powered, agentic products end to end.**
 
-Technical Lead · AI · Mobile · Backend · Full-stack · Buenos Aires, AR — Remote · 🟢 Open to work
+Forward Deployed Engineer · AI · Mobile · Full-stack · Buenos Aires, AR — Remote · 🟢 Open to work
 
 **[View the site ↗](https://stepans.space/)** · **[Previous landing ↗](https://stepans.space/portfolio/)** · **[Portfolio deck ↗](https://stepans.space/portfolio/deck.html)** · **[CV (PDF) ↗](https://stepans.space/uploads/Stepan-Nikulenko-CV.pdf)**
 
@@ -50,7 +50,7 @@ Plus six earlier products and games (2010 — 2021): Club Premier, Aeromexico, H
 
 ## About this repo
 
-An interactive landing page and a 16-slide presentation deck. Vite + React +
+An interactive landing page and an 18-slide presentation deck. Vite + React +
 TypeScript, plain CSS Modules over design tokens, tested with Vitest and
 Playwright, deployed to GitHub Pages via Actions.
 
@@ -60,7 +60,7 @@ Playwright, deployed to GitHub Pages via Actions.
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | `index.html` → `/`                             | Home: products, tools, interactive work and client work on a light bento layout (`src/components/home/`, content in `src/data/home.ts`) |
 | `portfolio/index.html` → `/portfolio/`         | Previous landing: editorial one-pager with paper/band alternating sections, oversized display type, dark-only                           |
-| `portfolio/deck.html` → `/portfolio/deck.html` | 16-slide deck: keyboard nav (arrows/Home/End), hash-linkable slides, scale-to-fit 1920×1080 stage                                       |
+| `portfolio/deck.html` → `/portfolio/deck.html` | 18-slide deck: keyboard nav (arrows/Home/End), hash-linkable slides, scale-to-fit 1920×1080 stage                                       |
 
 `public/deck.html` only redirects the old `/deck.html` address to `/portfolio/deck.html`, keeping the slide hash.
 
@@ -99,8 +99,8 @@ npm run build      # production build → dist/
   presentational.
 - **Work is two-tier** — 4 flagships via `FlagshipProject` (text column on the
   grid + a visual that bleeds off the page edge for imagery, `bleed={false}` for
-  text-based visuals) and 6 archive rows via `WorkIndex`, driven by
-  `src/data/compactProjects.ts`. **10 deck project slides** — all data-driven via
+  text-based visuals), then 3 "Now building" rows and 6 archive rows via `WorkIndex`, driven by
+  `src/data/compactProjects.ts`. **12 deck project slides** — all data-driven via
   one `ProjectSlide`, plus a Tydee mobile gallery slide.
 - **No canvas, no custom cursor** — the landing is type, rules and imagery; the
   only motion is the skill marquee and a 10px in-view fade, both disabled under
@@ -113,7 +113,7 @@ npm run build      # production build → dist/
 
 ## Author
 
-**Stepan Nikulenko** — Technical Lead · Mobile & Full-Stack Engineer
+**Stepan Nikulenko** — Forward Deployed Engineer · AI, Mobile & Full-Stack
 Buenos Aires, Argentina · Remote
 
 - Email: stepan.nikulenko@gmail.com

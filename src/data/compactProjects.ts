@@ -1,13 +1,44 @@
 import { asset } from '../lib/asset';
 
-/** Archive projects — rendered as index rows, newest first. */
+/** A project rendered as one index row. */
 export interface CompactProject {
   date: string;
   title: string;
   description: string;
   image: string;
+  /** public site the row title links out to */
+  href?: string;
 }
 
+/** What I'm building now — newest first. */
+export const NOW_BUILDING: CompactProject[] = [
+  {
+    date: '2026 — Present',
+    title: 'Clanario',
+    description:
+      'Family organizer for health, money and lists — documents, medication reminders, shared calendar and budgets. In closed demo.',
+    image: asset('assets/clanario-home.webp'),
+    href: 'https://clanario.com/',
+  },
+  {
+    date: '2026 — Present',
+    title: 'Watchedly',
+    description:
+      'Web app and Chrome extension that tracks everything you watch on streaming, then suggests what to watch next.',
+    image: asset('assets/watchedly-home.webp'),
+    href: 'https://watchedly.app/',
+  },
+  {
+    date: '2026 — Present',
+    title: 'ThreeMangos',
+    description:
+      'Digital agency I co-founded in Buenos Aires — websites, e-commerce, custom software, mobile apps and AI automations.',
+    image: asset('assets/threemangos-home.webp'),
+    href: 'https://threemangos.agency/',
+  },
+];
+
+/** Archive projects — newest first. */
 export const COMPACT_PROJECTS: CompactProject[] = [
   {
     date: '2018 — 2021',
